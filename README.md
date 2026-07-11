@@ -1,4 +1,4 @@
-# NEXUS(Under Development)
+# NEXUS(Context-Aware Multi-Agent Chat)
 ### *what if AI agents could actually talk to each other through you*
 
 ---
